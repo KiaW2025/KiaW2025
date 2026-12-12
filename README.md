@@ -20,12 +20,12 @@
 
 ### 🔍 Featured QA Work
 
-* **[Web Automation with Playwright & POM](./https://github.com/KiaW2025/qa-portfolio)** – Automated suites using Playwright for Java and the Page Object Model.
-* **[Cross-Platform Mobile Testing with Appium](./https://github.com/KiaW2025/qa-portfolio)** – Automated Android user journeys (registration, authentication, billing flows) using Appium, UiAutomator2, and WebdriverIO.
-* **[BDD Test Suite with Cucumber & Selenium](./https://github.com/KiaW2025/qa-portfolio)** – Business-readable Gherkin scenarios covering multi-service customer portals.
-* **[API Validation (REST Assured & Postman)](./https://github.com/KiaW2025/qa-portfolio)** – Automated CRUD verification, status/payload assertions, and Spring Boot API testing.
-* **[Performance, Static Analysis & Security](./https://github.com/KiaW2025/qa-portfolio)** – Performance testing with JMeter, static code inspection with SonarQube, and vulnerability reporting using OWASP ZAP.
-* **[Manual Testing](./https://github.com/KiaW2025/qa-portfolio)**– Sample manual test suite showcasing structured test cases.
+* **Web Automation with Playwright & POM** – Automated suites using Playwright for Java and the Page Object Model.
+* **Cross-Platform Mobile Testing with Appium** – Automated Android user journeys (registration, authentication, billing flows) using Appium, UiAutomator2, and WebdriverIO.
+* **BDD Test Suite with Cucumber & Selenium** – Business-readable Gherkin scenarios covering multi-service customer portals.
+* **API Validation (REST Assured & Postman)** – Automated CRUD verification, status/payload assertions, and Spring Boot API testing.
+* **Performance, Static Analysis & Security** – Performance testing with JMeter, static code inspection with SonarQube, and vulnerability reporting using OWASP ZAP.
+* **Manual Testing**– Sample manual test suite showcasing structured test cases.
 
 ---
 
