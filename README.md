@@ -23,7 +23,7 @@
 * **[BDD Test Suite with Cucumber & Selenium](./link-to-repo)** – Business-readable Gherkin scenarios covering multi-service customer portals.
 * **[API Validation (REST Assured & Postman)](./link-to-repo)** – Automated CRUD verification, status/payload assertions, and Spring Boot API testing.
 * **[Performance, Static Analysis & Security](./link-to-repo)** – Performance testing with JMeter, static code inspection with SonarQube, and vulnerability reporting using OWASP ZAP.
-* **[Manual Testing]**– Sample manual test suite showcasing structured test cases.
+* **[Manual Testing](./link-to-repo)**– Sample manual test suite showcasing structured test cases.
 
 ---
 
