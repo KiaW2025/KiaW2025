@@ -1,26 +1,37 @@
-## Hi there 👋
+### Hi, I'm KiaW2025 [Kiyara Weerasinghe] 👋
 
-<h1 align="center">Hi 👋, I'm KiaW2025</h1>
-<h3 align="center">Enthusiastic Learner</h3>
+**Dedicated Software Quality Assurance (SQA) intern** with hands-on industrial experience in **manual and automated testing** across web, mobile, and API layers. I focus on building maintainable test frameworks, catching regressions early, and improving software reliability through structured QA processes. Experienced in end-to-end manual and automated testing, having designed and executed 200+ manual test cases, detailed bug reports, and Requirement Traceability Matrices (RTMs), while building automated UI, mobile, and API test suites using Playwright, Selenium, Appium, and REST Assured.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> </a> </p>
+### 🛠️ Tech Stack & QA Tooling
 
-<!--
-**KiaW2025/KiaW2025** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+* **Web & Mobile Automation:** Playwright, Selenium WebDriver, Appium (UiAutomator2), WebdriverIO, Cucumber (BDD)
+* **API & Performance Testing:** REST Assured, Postman, Apache JMeter
+* **Code Quality & Security:** SonarQube, OWASP ZAP (Dynamic Security Reporting), Allure Reporting, TestNG
+* **Databases & Backend Validation:** MySQL, MongoDB, Supabase
+* **Development, Design, & Version Control:** MERN Stack (MongoDB, Express.js, React, Node.js), Figma, Git, GitHub
+* **Languages:** Java, Python, JavaScript, TypeScript, HTML, CSS,
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔍 Featured QA Work
+
+* **[Web Automation with Playwright & POM](./link-to-repo)** – Automated suites using Playwright for Java and the Page Object Model.
+* **[Cross-Platform Mobile Testing with Appium](./link-to-repo)** – Automated Android user journeys (registration, authentication, billing flows) using Appium, UiAutomator2, and WebdriverIO.
+* **[BDD Test Suite with Cucumber & Selenium](./link-to-repo)** – Business-readable Gherkin scenarios covering multi-service customer portals.
+* **[API Validation (REST Assured & Postman)](./link-to-repo)** – Automated CRUD verification, status/payload assertions, and Spring Boot API testing.
+* **[Performance, Static Analysis & Security](./link-to-repo)** – Performance testing with JMeter, static code inspection with SonarQube, and vulnerability reporting using OWASP ZAP.
+* **[Manual Testing]**– Sample manual test suite showcasing structured test cases.
+
+---
+
+### 📫 Connect With Me
+* **LinkedIn:** https://www.linkedin.com/in/kiyara-weerasinghe-70505b240/
+* **Email:** kiyaraweerasinghe@gmail.com
+
+ ---
+
+### 😊 About Myself 
+Enthusiastic learner and a hard-worker. Loves challenges and exploring the unknown. Believer of the quote "Good things come from good intentions". 
