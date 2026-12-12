@@ -12,6 +12,8 @@
 * **Databases & Backend Validation:** MySQL, MongoDB, Supabase
 * **Development, Design, & Version Control:** MERN Stack (MongoDB, Express.js, React, Node.js), Figma, Git, GitHub
 * **Languages:** Java, Python, JavaScript, TypeScript, HTML, CSS,
+* **Agile & Project Management:** Agile/Scrum workflows, SDLC & STLC processes, and Trello.
+
 
 
 ---
